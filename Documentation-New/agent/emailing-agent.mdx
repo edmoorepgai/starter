@@ -1,0 +1,101 @@
+---
+title: "Emailing Agent"
+description: "AI-powered email agent that uses account intelligence to draft, send, and follow up on personalised outreach"
+icon: "envelope"
+---
+
+The Emailing Agent connects your email to PG:AI's intelligence layer — enabling the AI to draft, respond, and follow up with full account context.
+
+Email threads contain valuable context — objections raised, questions asked, commitments made — that AI assistants typically can't access. AgentMail bridges that gap by connecting your email to the agent alongside Intelligence data.
+
+{/* VIDEO PLACEHOLDER: Short walkthrough of AgentMail */}
+
+{/* IMAGE PLACEHOLDER: Screenshot of AgentMail main view */}
+
+## Key capabilities
+
+- **Inbound email webhook processing** — emails are received and parsed automatically
+- **Email threading** — messages are grouped into conversation threads
+- **Attachment handling** — files are stored and accessible to the agent
+- **Email context in conversations** — the AI Assistant and Workflows can reference email history
+
+## Who it's for
+
+| Role | How they use it |
+|------|----------------|
+| Account executives | Give the agent email context when generating content or answering questions. "Draft a follow-up to the email thread with Sarah from ServiceNow." |
+| Teams | Automated email processing tied to account intelligence for shared visibility |
+
+## How it works
+
+AgentMail connects inbound email to the agent. Emails are threaded, messages and attachments are parsed, and the content is made available as context for agent conversations and workflows.
+
+When you ask the agent to draft a follow-up or reference a previous conversation, it can pull from email threads alongside Intelligence data — giving the agent a more complete picture of the account relationship.
+
+## Key benefits
+
+- **Email-aware AI** — the agent knows what's been discussed via email, not just what's in the Intelligence profile
+- **Better follow-ups** — draft responses that reference previous email context
+- **Unified context** — Intelligence data plus email history gives the agent a complete picture of the account relationship
+
+## Setup
+
+<Note>
+AgentMail setup is managed at the organisation level by an admin.
+</Note>
+
+<Steps>
+  <Step title="Navigate to settings">
+    Go to **Settings > Integrations > AgentMail**.
+  </Step>
+  <Step title="Configure the webhook">
+    Configure the **inbound webhook** to receive emails.
+  </Step>
+  <Step title="Map email addresses">
+    Map email addresses to PG:AI user accounts.
+  </Step>
+  <Step title="Test the connection">
+    Send a test email to the configured address.
+  </Step>
+</Steps>
+
+Once connected, inbound emails are automatically threaded and parsed. Attachments are stored and accessible to the agent.
+
+{/* IMAGE PLACEHOLDER: Screenshot showing AgentMail setup configuration */}
+
+## Verification
+
+After setup, verify the connection:
+
+<Steps>
+  <Step title="Send a test email">
+    Send a test email to the configured address.
+  </Step>
+  <Step title="Open the Agent tab">
+    Open the Agent tab on any account.
+  </Step>
+  <Step title="Ask the agent">
+    Ask the agent: "Show me recent email threads."
+  </Step>
+  <Step title="Confirm">
+    The test email should appear in the response.
+  </Step>
+</Steps>
+
+<Warning>
+AgentMail is early-stage. Scope and capabilities may evolve as the feature matures.
+</Warning>
+
+## Related modules
+
+<CardGroup cols={2}>
+  <Card title="AI Assistant" icon="comments" href="/Documentation-New/agent/ai-assistant">
+    The AI Assistant uses email context to provide email-aware research and responses.
+  </Card>
+  <Card title="Canvas" icon="file-lines" href="/Documentation-New/agent/canvas">
+    Generate documents that incorporate email thread context for more complete account narratives.
+  </Card>
+  <Card title="Workflows" icon="diagram-project" href="/Documentation-New/agent/workflows">
+    Include email context in automated workflow steps for personalised content generation.
+  </Card>
+</CardGroup>

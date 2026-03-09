@@ -1,55 +1,141 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "PG:AI Docs",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#5d4af6",
+    "light": "#5d4af6",
+    "dark": "#5d4af6"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "/images/pgai-favicon.png",
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Get Started",
         "groups": [
           {
             "group": "Get Started",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
-            ]
-          },
-          {
-            "group": "Essentials",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/settings",
-              "essentials/navigation",
-              "essentials/reusable-snippets"
+              "Documentation-New/get-started/introduction",
+              "Documentation-New/get-started/quickstart",
+              "Documentation-New/get-started/for-aes-scs",
+              "Documentation-New/get-started/for-bdrs",
+              "Documentation-New/get-started/for-sales-leaders",
+              "Documentation-New/get-started/for-revops",
+              "Documentation-New/get-started/faq"
             ]
           }
         ]
       },
       {
-        "tab": "API Reference",
+        "tab": "Playbooks",
         "groups": [
           {
-            "group": "API Documentation",
+            "group": "Playbooks",
             "pages": [
-              "api-reference/introduction"
+              "Documentation-New/playbooks/overview",
+              "Documentation-New/playbooks/meeting-preparation",
+              "Documentation-New/playbooks/account-planning",
+              "Documentation-New/playbooks/territory-planning",
+              "Documentation-New/playbooks/prospecting-outbound",
+              "Documentation-New/playbooks/competitive-research",
+              "Documentation-New/playbooks/qbr-ebc-preparation",
+              "Documentation-New/playbooks/new-territory-ramp",
+              "Documentation-New/playbooks/content-generation",
+              "Documentation-New/playbooks/account-monitoring",
+              "Documentation-New/playbooks/territory-analysis-project"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Accounts",
+        "groups": [
+          {
+            "group": "Intelligence",
+            "pages": [
+              "Documentation-New/intelligence/overview",
+              "Documentation-New/intelligence/strategic-insights",
+              "Documentation-New/intelligence/tech-stack",
+              "Documentation-New/intelligence/jobs-hiring-signals",
+              "Documentation-New/intelligence/financial-intelligence",
+              "Documentation-New/intelligence/contacts-org-chart",
+              "Documentation-New/intelligence/sales-engagement"
             ]
           },
           {
-            "group": "Endpoint Examples",
+            "group": "Agent",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "Documentation-New/agent/ai-assistant",
+              "Documentation-New/agent/canvas",
+              "Documentation-New/agent/emailing-agent",
+              "Documentation-New/agent/workflows",
+              "Documentation-New/agent/account-toolbar"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Territories",
+        "groups": [
+          {
+            "group": "Planning & Scoring",
+            "pages": [
+              "Documentation-New/territory/overview",
+              "Documentation-New/territory/territory-management",
+              "Documentation-New/territory/territory-enrichment",
+              "Documentation-New/territory/scoring-models",
+              "Documentation-New/territory/strategic-insights-scoring",
+              "Documentation-New/territory/scenarios-recommendations"
+            ]
+          },
+          {
+            "group": "Analysis & Data",
+            "pages": [
+              "Documentation-New/territory/custom-columns",
+              "Documentation-New/territory/employee-groups",
+              "Documentation-New/territory/jobs",
+              "Documentation-New/territory/territory-analytics"
+            ]
+          },
+          {
+            "group": "Monitoring",
+            "pages": [
+              "Documentation-New/monitor/monitoring-agents",
+              "Documentation-New/monitor/alerts"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Configuration",
+        "groups": [
+          {
+            "group": "Configuration",
+            "pages": [
+              "Documentation-New/configuration/overview",
+              "Documentation-New/configuration/favourite-technologies",
+              "Documentation-New/configuration/personas",
+              "Documentation-New/configuration/custom-insights",
+              "Documentation-New/configuration/datasets",
+              "Documentation-New/configuration/engage-settings",
+              "Documentation-New/configuration/workflow-templates",
+              "Documentation-New/configuration/crm-integration",
+              "Documentation-New/configuration/team-permissions"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API",
+        "groups": [
+          {
+            "group": "API",
+            "pages": [
+              "Documentation-New/api/overview",
+              "Documentation-New/api/authentication",
+              "Documentation-New/api/endpoints",
+              "Documentation-New/api/webhooks"
             ]
           }
         ]
@@ -58,45 +144,29 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Community",
-          "href": "https://mintlify.com/community",
-          "icon": "slack"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "Website",
+          "href": "https://www.getpg.ai",
+          "icon": "browser"
         }
       ]
     }
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/logo/pgailogo.svg",
+    "dark": "/logo/pg-ai-white.png"
   },
   "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
+    "links": [],
     "primary": {
       "type": "button",
       "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "href": "https://www.app.getpg.ai/login"
     }
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "linkedin": "https://www.linkedin.com/company/pipeline-generation-ai"
     }
-  }
+  },
+  "integrations": {}
 }

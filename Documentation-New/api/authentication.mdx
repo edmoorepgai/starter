@@ -1,0 +1,36 @@
+---
+title: "Authentication"
+description: "Authenticate with the PG:AI API using API keys"
+icon: "key"
+---
+
+{/* PLACEHOLDER: Full authentication docs */}
+
+All API requests require authentication via an API key passed in the request header.
+
+## Getting your API key
+
+<Steps>
+  <Step title="Navigate to settings">
+    Go to **Configuration > API** in your PG:AI workspace.
+  </Step>
+  <Step title="Generate a key">
+    Click **Generate API Key** and give it a descriptive name.
+  </Step>
+  <Step title="Copy and store securely">
+    Copy the key immediately — it won't be shown again. Store it securely (e.g. in environment variables or a secrets manager).
+  </Step>
+</Steps>
+
+## Using your API key
+
+Include the API key in the `Authorization` header:
+
+```bash
+curl -X GET https://api.getpg.ai/v1/accounts \
+  -H "Authorization: Bearer YOUR_API_KEY"
+```
+
+<Warning>
+Never expose your API key in client-side code, public repositories, or browser requests.
+</Warning>
